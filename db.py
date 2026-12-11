@@ -352,3 +352,9 @@ def report_status_summary(min_biaya: int = 0) -> list[dict]:
     """
     with get_connection() as conn:
         return [dict(row) for row in conn.execute(query, (int(min_biaya),)).fetchall()]
+
+daftar_teknisi = get_all_teknisi
+cari_teknisi_by_id = get_teknisi_by_id
+tambah_teknisi = create_teknisi
+ubah_teknisi = update_teknisi
+hapus_teknisi = delete_teknisi
