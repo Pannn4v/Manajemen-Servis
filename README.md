@@ -35,6 +35,19 @@ Aplikasi ini menggunakan SQLite sebagai database dan Rich untuk menampilkan anta
 - Ringkasan status tiket servis.
 - Perhitungan total biaya dan pendapatan.
 
+## Tangkapan Layar Aplikasi
+
+> *Letakkan file gambar tangkapan layar ke dalam folder `screenshots/` lalu sesuaikan nama filenya di bawah ini.*
+
+1. **Menu Utama Aplikasi**
+   ![Menu Utama](screenshots/menu_utama.png)
+
+2. **Operasi CRUD (Tiket Servis / Pelanggan / Teknisi)**
+   ![CRUD Data](screenshots/crud_tiket.png)
+
+3. **Laporan Operasional (JOIN & Agregasi)**
+   ![Laporan Operasional](screenshots/laporan.png)
+
 ## Teknologi yang Digunakan
 
 - **Python** — bahasa pemrograman utama.
@@ -56,6 +69,7 @@ manajemen-servis/
 │   └── 03_queries.sql
 │
 ├── db.py
+├── main.py
 ├── pelanggan_ui.py
 ├── teknisi_ui.py
 ├── laporan.py
@@ -91,10 +105,8 @@ pip install -r requirements.txt
 Jalankan file utama aplikasi menggunakan perintah:
 
 ```bash
-python nama_file_utama.py
+python main.py
 ```
-
-Ganti `nama_file_utama.py` dengan nama file utama yang digunakan dalam proyek.
 
 ## Database
 
@@ -106,6 +118,15 @@ Database menyimpan beberapa jenis data, yaitu:
 - Tiket servis.
 
 Struktur tabel dan data awal disimpan dalam folder `sql`.
+
+## Pembagian Tugas Anggota
+
+| Peran | Nama | NIM | Branch | Tanggung Jawab |
+| :--- | :--- | :--- | :--- | :--- |
+| Anggota A (Ketua) | .................. | .................. | `fitur/sql-dan-teknisi` | Setup repo GitHub, `sql/01_schema.sql`, `sql/02_seed.sql`, `sql/03_queries.sql`, `teknisi_ui.py`, review & merge PR |
+| Anggota B | .................. | .................. | `fitur/database` | Lapisan data SQLite (`db.py`): koneksi, `PRAGMA foreign_keys`, CRUD 3 tabel, query laporan |
+| Anggota C | .................. | .................. | `fitur/ui-ticket` | Menu utama & CRUD TUI tiket servis (`main.py`) |
+| Anggota D | .................. | .................. | `fitur/pelanggan-laporan` | CRUD TUI pelanggan (`pelanggan_ui.py`), laporan (`laporan.py`), dan dokumentasi (`README.md`) |
 
 ## Tujuan Proyek
 
