@@ -43,10 +43,12 @@ Aplikasi ini menggunakan SQLite sebagai database dan Rich untuk menampilkan anta
    ![Menu Utama](screenshots/menu_utama.png)
 
 2. **Operasi CRUD (Tiket Servis / Pelanggan / Teknisi)**
-   ![CRUD Data](screenshots/crud_tiket.png)
+   ![CRUD Data 1](screenshots/crud_1.png)
+   ![CRUD Data 2](screenshots/crud_2.png)
 
 3. **Laporan Operasional (JOIN & Agregasi)**
-   ![Laporan Operasional](screenshots/laporan.png)
+   ![Laporan Operasional 1](screenshots/laporan_1.png)
+   ![Laporan Operasional 2](screenshots/laporan_2.png)
 
 ## Teknologi yang Digunakan
 
