@@ -123,10 +123,10 @@ Struktur tabel dan data awal disimpan dalam folder `sql`.
 
 | Peran | Nama | NIM | Branch | Tanggung Jawab |
 | :--- | :--- | :--- | :--- | :--- |
-| Anggota A (Ketua) | .................. | .................. | `fitur/sql-dan-teknisi` | Setup repo GitHub, `sql/01_schema.sql`, `sql/02_seed.sql`, `sql/03_queries.sql`, `teknisi_ui.py`, review & merge PR |
-| Anggota B | .................. | .................. | `fitur/database` | Lapisan data SQLite (`db.py`): koneksi, `PRAGMA foreign_keys`, CRUD 3 tabel, query laporan |
-| Anggota C | .................. | .................. | `fitur/ui-ticket` | Menu utama & CRUD TUI tiket servis (`main.py`) |
-| Anggota D | .................. | .................. | `fitur/pelanggan-laporan` | CRUD TUI pelanggan (`pelanggan_ui.py`), laporan (`laporan.py`), dan dokumentasi (`README.md`) |
+| Anggota A (Ketua) | Pandu Kusuma Utama | 2601010045 | `fitur/sql-dan-teknisi` | Setup repo GitHub, `sql/01_schema.sql`, `sql/02_seed.sql`, `sql/03_queries.sql`, `teknisi_ui.py`, review & merge PR |
+| Anggota B | Bagus Perwira | 2601010036 | `fitur/database` | Lapisan data SQLite (`db.py`): koneksi, `PRAGMA foreign_keys`, CRUD 3 tabel, query laporan |
+| Anggota C | I Komang Adi Juniartawan | 2601010030 | `fitur/ui-ticket` | Menu utama & CRUD TUI tiket servis (`main.py`) |
+| Anggota D | I Putu Gede Mahadi Suputra | 2601010029 | `fitur/pelanggan-laporan` | CRUD TUI pelanggan (`pelanggan_ui.py`), laporan (`laporan.py`), dan dokumentasi (`README.md`) |
 
 ## Tujuan Proyek
 
