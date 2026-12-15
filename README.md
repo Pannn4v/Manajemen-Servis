@@ -37,8 +37,6 @@ Aplikasi ini menggunakan SQLite sebagai database dan Rich untuk menampilkan anta
 
 ## Tangkapan Layar Aplikasi
 
-> *Letakkan file gambar tangkapan layar ke dalam folder `screenshots/` lalu sesuaikan nama filenya di bawah ini.*
-
 1. **Menu Utama Aplikasi**
    ![Menu Utama](screenshots/menu_utama.png)
 
